@@ -1,3 +1,8 @@
+---
+import '../styles/global.css';
+import HelloReact from '../components/HelloReact.jsx';
+---
+
 <!doctype html>
 <html lang="en">
 	<head>
@@ -8,15 +13,10 @@
 		<title>Astro Basics</title>
 	</head>
 	<body>
+		<h1 class="text-3xl font-bold underline text-center">
+			HELLO WORLD
+		</h1>
+		<HelloReact client:load/>
 		<slot />
 	</body>
 </html>
-
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>
